@@ -1,0 +1,19 @@
+# Java
+*.class
+target/
+.gradle/
+build/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files — examples read credentials from environment variables; never check in
+.env
+.env.local
+*.envrc
